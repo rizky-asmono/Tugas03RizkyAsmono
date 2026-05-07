@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tugas03RizkyAsmono</string>
+    <string name="home">Layar Home</string>
+    <string name="krs">Kartu Rencana Studi</string>
+    <string name="khs">Kartu Hasil Studi</string>
+    <string name="transkrip">Transkrip</string>
+    <string name="profil">Profil Mahasiswa</string>
+</resources>
